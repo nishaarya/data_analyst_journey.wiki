@@ -43,7 +43,7 @@ Welcome to the data_analyst_journey wiki!
 * Business metric: A standard of measurement used to solve a business task
 * Business task: The question or problem data analysis resolves for a business
 
-#C
+# C
 
 * C# : An object-oriented programming language used to create games and mobile apps in the .NET open source developer platform
 * C++: An extension of the C programming language that is used to create console games, such as those for Xbox
@@ -94,7 +94,7 @@ Welcome to the data_analyst_journey wiki!
 * CSV (comma-separated values) file: A delimited text file that uses a comma to separate values
 * Currency: The aspect of data ethics that presumes individuals should be aware of financial transactions resulting from the use of their personal data and the scale of those transactions
 
-#D
+# D
 
 * Dashboard: A tool that monitors live, incoming data
 * Data: A collection of facts
@@ -158,7 +158,7 @@ Welcome to the data_analyst_journey wiki!
 * Duplicate data: Any record that inadvertently shares data with another record
 * Dynamic visualizations: Data visualizations that are interactive or change over time
 
-#E
+# E
 
 * Elevator pitch: A short statement describing an idea or concept
 * Emphasis: The design principle of arranging visual elements to focus the audience’s attention on important information in a data visualization
@@ -168,7 +168,7 @@ Welcome to the data_analyst_journey wiki!
 * Ethics: Well-founded standards of right and wrong that prescribe what humans ought to do, usually in terms of rights, obligations, benefits to society, fairness, or specific virtues
 * External data: Data that lives, and is generated, outside of an organization
 
-#F
+# F
 
 * Facets (R): A series of functions that splits data into subsets in a matrix of panels
 * Factor (R): An object that stores categorical data where the data values are limited and usually based on a finite group, such as country or year
@@ -189,7 +189,7 @@ Welcome to the data_analyst_journey wiki!
 * Function (R): A body of reusable code for performing specific tasks in R
 * FWF (fixed-width file): A text file with a specific format, which enables the saving of textual data in an organized fashion
 
-#G
+# G
 * GAM (generalized additive model) smoothing (R): A process for smoothing plots with a large number of points
 * Gantt chart: A data visualization that displays the duration of events or activities on a timeline
 * Gap analysis: A method for examining and evaluating the current state of a process in order to identify opportunities for improvement in the future
@@ -201,7 +201,7 @@ Welcome to the data_analyst_journey wiki!
 * Good data source: A data source that is reliable, original, comprehensive, current, and cited (ROCCC) 
 * GROUP BY: A SQL clause that groups rows that have the same values from a table into summary rows 
 
-#H
+# H
 
 * HAVING: A SQL clause that adds a filter to a query instead of the underlying table that can only be used with aggregate functions
 * head() (R): An R function that returns a preview of the column names and the first few rows of a dataset
@@ -215,7 +215,7 @@ Welcome to the data_analyst_journey wiki!
 * Hypothesis: A theory that one might try to prove or disprove with data
 * Hypothesis testing: A process to determine if a survey or experiment has meaningful results
 
-#I
+# I
 
 * IDE (Integrated Development Environment): A software application that brings together all the tools a data analyst may want to use in a single place
 * Incomplete data: Data that is missing important fields
@@ -227,15 +227,15 @@ Welcome to the data_analyst_journey wiki!
 * Internal data: Data that lives within a company’s own systems
 * Interpretation bias: The tendency to interpret ambiguous situations in a positive or negative way
 
-#J
+# J
 
 * Java: A programming language widely used to create enterprise web applications that can run on multiple clients
 * JOIN: A SQL function that is used to combine rows from two or more tables based on a related column
 * Jupyter Notebook: An open-source web application used to create and share documents that contain live code, equations, visualizations and narrative text
 
-#K
+# K
 
-#L
+# L
 
 * Label: Text in a visualization that identifies a value or describes a scale
 * Labels and annotations (R): A group of R functions used for customizing a plot
@@ -255,7 +255,7 @@ Welcome to the data_analyst_journey wiki!
 * Logical operator: An operator that returns a logical data type
 * Long data: A dataset in which each row is one time point per subject, so each subject has data in multiple rows
 
-#M
+# M
 
 * Mandatory: A data value that cannot be left blank or empty
 * Map: A data visualization that organizes data geographically
@@ -285,7 +285,7 @@ Welcome to the data_analyst_journey wiki!
 * Movement: The design principle of arranging visual elements to guide the audience’s eyes from one part of a data visualization to another
 * mutate() (R): An R function that makes changes to a dataframe separating and merging columns or creating new variables 
 
-#N
+# N
 
 * Naming conventions: Consistent guidelines that describe the content, creation date, and version of a file in its name
 * Narrative: (Refer to Story)
@@ -297,7 +297,7 @@ Welcome to the data_analyst_journey wiki!
 * Notebook: An interactive, editable programming environment for creating data reports and showcasing data skills
 * Null: An indication that a value does not exist in a dataset
 
-#O
+# O
 
 * Observation: The attributes that describe a piece of data contained in a row of a table
 * Observer bias: The tendency for different people to observe things differently (also called experimenter bias)
@@ -313,7 +313,7 @@ Welcome to the data_analyst_journey wiki!
 * Outer query: A SQL statement containing a subquery 
 * Ownership: The aspect of data ethics that presumes individuals own the raw data they provide and have primary control over its usage, processing, and sharing 
 
-#P
+# P
 
 * Package (R): A unit of reproducible R code
 * Packed bubble chart: A data visualization that displays data in clustered circles
@@ -335,14 +335,14 @@ Welcome to the data_analyst_journey wiki!
 * Proportion: The design principle of using the relative size and arrangement of visual elements to demonstrate information in a data visualization
 * Python: A general-purpose programming language
 
-#Q
+# Q
 
 * Qualitative data: A subjective and explanatory measure of a quality or characteristic
 * Quantitative data: A specific and objective measure, such as a number, quantity, or range
 * Query: A request for data or information from a database
 * Query language: A computer programming language used to communicate with a database
 
-#R
+# R
 
 * R: A programming language used for statistical analysis, visualization, and other data analysis 
 * R Markdown: A file format for making dynamic documents with R
@@ -371,7 +371,7 @@ Welcome to the data_analyst_journey wiki!
 * ROUND: A SQL function that returns a number rounded to a certain number of decimal places. 
 * Ruby: An object-oriented programming language for web application development
 
-#S
+# S
 
 * Sample: In data analytics, a segment of a population that is representative of the entire population
 * Sampling bias: Overrepresenting or underrepresenting certain members of a population as a result of working with a sample that is not representative of the population as a whole
@@ -421,7 +421,7 @@ Welcome to the data_analyst_journey wiki!
 * Symbol map: A data visualization that displays a mark over a given longitude and latitude
 * Syntax: The predetermined structure of a language that includes all required words, symbols, and punctuation, as well as their proper placement
 
-#T
+# T
 
 * Tableau: A business intelligence and analytics platform that helps people visualize, understand, and make decisions with data
 * Technical mindset: The ability to break things down into smaller steps or pieces and work with them in an orderly and logical way
@@ -441,7 +441,7 @@ Welcome to the data_analyst_journey wiki!
 * Turnover rate: The rate at which employees voluntarily leave a company
 * Typecasting: Converting data from one type to another
 
-#U
+# U
 
 * Unbiased sampling: When the sample of the population being measured is representative of the population as a whole
 * Underscores: Lines used to underline words and connect text characters
@@ -451,7 +451,7 @@ Welcome to the data_analyst_journey wiki!
 * Unity: The design principle of using visual elements that complement each other to create aesthetic appeal and clarity in a data visualization
 * Unstructured data: Data that is not organized in any easily identifiable manner
 
-#V
+# V
 
 * Validity: The degree to which data conforms to constraints when it is input, collected, or created
 * VALUE: A spreadsheet function that converts a text string that represents a number to a numeric value
@@ -465,21 +465,21 @@ Welcome to the data_analyst_journey wiki!
 * Visualization: (Refer to Data visualization) 
 * VLOOKUP: A spreadsheet function that vertically searches for a certain value in a column to return a corresponding piece of information
 
-#W
+# W
 
 * WHERE: The section of a query that specifies criteria that the requested data must meet
 * Wide data: A dataset in which every data subject has a single row with multiple columns to hold the values of various attributes of the subject
 * WITH: A SQL clause that creates a temporary table that can be queried multiple times
 * World Health Organization: An organization whose primary role is to direct and coordinate international health within the United Nations system
 
-#X
+# X
 
 * X-axis: The horizontal line of a graph usually placed at the bottom, which is often used to represent time scales and discrete categories
 
-#Y
+# Y
 
 * Y-axis: The vertical line of a graph usually placed to the left, which is often used to represent frequencies and other numerical variables
 * YAML: A language that translates data to improve readability
 
-#Z
+# Z
 
