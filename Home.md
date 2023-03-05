@@ -28,7 +28,7 @@ Welcome to the data_analyst_journey wiki!
 * AVERAGE: A spreadsheet function that returns an average of the values from a selected range
 * AVERAGEIF: A spreadsheet function that returns the average of all cell values from a given range that meet a specified condition 
 
-#B
+# B
 
 * Bad data source: A data source that is not reliable, original, comprehensive, current, and cited (ROCCC) 
 * Balance: The design principle of creating aesthetic appeal and clarity in a data visualization by evenly distributing visual elements
